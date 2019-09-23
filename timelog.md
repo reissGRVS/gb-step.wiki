@@ -1,0 +1,16 @@
+# Timelog
+
+* Game Boy Advance Emulator
+* Reiss Greaves
+* 2253147G
+* Jeremy Singer
+
+## Week 1
+
+### 23 Sep 2019
+
+* *0.5 hours* Read the project guidance notes
+* *0.5 hours* Investigate costs of Atlassian suite (Bitbucket, Jira, Confluence, Bamboo)
+* *0.5 hours* Setup GitHub repository, create and populate timelog file, setup Zotero
+* *1.5 hours* Find emulator development communities and find appropriate documents for GBA emulation
+* *4 hours* Skim through technical documents (ARM manual, GBATEK) to find necessary components and outline a rough plan
