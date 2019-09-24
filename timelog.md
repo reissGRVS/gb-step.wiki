@@ -14,3 +14,7 @@
 * *0.5 hours* Setup GitHub repository, create and populate timelog file, setup Zotero
 * *1.5 hours* Find emulator development communities and find appropriate documents for GBA emulation
 * *4 hours* Skim through technical documents (ARM manual, GBATEK) to find necessary components and outline a rough plan
+
+### 24 Sep 2019
+
+* *4 hours* Attend introduction lectures for team project
