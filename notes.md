@@ -1,4 +1,4 @@
-OPTIONS FOR EMULATION
+## OPTIONS FOR EMULATION
 
 Write own software interpreter. Could also try implementing dynamic translation (complicated).
 - Advantages
@@ -17,12 +17,11 @@ Use just QEMU for CPU.
 	The above disadvantage but again because QEMU looks disgusting to work with
 
 
-Potential to narrow targeted platforms initially to RaspPi would 
-allow for development of an OS for RPi that emulates GBA. 
-This would be possible on ARM11 processor based RPis (and I think all others, not currently certain) due to compatibility with ARM7TDMI, allowing for no software instruction decoding.
+Potential to narrow targeted platforms initially to RaspPi would allow for development of an OS for RPi that emulates GBA.
 - Advantages
 	Performance should be excessively good
 	Opens up route to play with hardware directly
+	No instruction decoding required due to compatible CPUs instruction sets
 - Disadvantages
 	Lack of portability
 	Overkill (whether this is actually a disadvantage is a mindset :) )
