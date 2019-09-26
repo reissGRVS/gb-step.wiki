@@ -23,3 +23,7 @@
 
 * *0.5 hours* W1 Meeting
 * *3.5 hours* Investigate different emulation options see https://github.com/reissGRVS/gb-step/wiki/notes/1e2de86db090adf6f047cf29099ec002b445af50
+
+### 26 Sep 2019
+
+* *2 hours* Further investigation of emulation options as above
