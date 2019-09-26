@@ -7,7 +7,7 @@ Write own software interpreter. Could also try implementing dynamic translation 
 - Disadvantages
 	Unlikely to reach same level of accuracy as other options in the time frame
 
-Use just QEMU for CPU.
+Use just QEMU for CPU. or alternative QEMU based CPU emulation lib https://github.com/unicorn-engine/unicorn
 - Advantages 
 	Already has dynamic translation, 
 	Can likely base off of an existing processor impl
