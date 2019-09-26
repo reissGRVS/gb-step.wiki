@@ -16,6 +16,7 @@ Use just QEMU for CPU. or alternative QEMU based CPU emulation lib https://githu
 - Disadvantages  
 	Need to familiarise with QEMU (possibly more complicated than just implementing own interpreter)  
 	The above disadvantage but again because QEMU looks disgusting to work with  
+	Complexity of syncing dynamic recompilation whilst maintaining the performance benefits of it is extremely high  
 
 
 Potential to narrow targeted platforms initially to early RaspPis that run using armel images (https://wiki.debian.org/RaspberryPi) would allow for development of an OS for RPi that emulates GBA.
