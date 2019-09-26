@@ -17,7 +17,7 @@ Use just QEMU for CPU.
 	The above disadvantage but again because QEMU looks disgusting to work with
 
 
-Potential to narrow targeted platforms initially to RaspPi would allow for development of an OS for RPi that emulates GBA.
+Potential to narrow targeted platforms initially to early RaspPis that run using armel images (https://wiki.debian.org/RaspberryPi) would allow for development of an OS for RPi that emulates GBA.
 - Advantages
 	Performance should be excessively good
 	Opens up route to play with hardware directly
