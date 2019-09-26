@@ -14,7 +14,7 @@ Use just QEMU for CPU. or alternative QEMU based CPU emulation lib https://githu
 	Can likely base off of an existing processor impl  
 	Likely to be very accurate and more performant than my solution  
 - Disadvantages  
-	Need to familiarise with QEMU (possibly more complicated than just implementing own interpreter)  
+	Need to familiarise with QEMU (possibly more complicated than just implementing own interpreter). Unicorn engine has better documentation and is more focused on this task, however also has higher potential to be buggy.  
 	The above disadvantage but again because QEMU looks disgusting to work with  
 	Complexity of syncing dynamic recompilation whilst maintaining the performance benefits of it is extremely high  
 
