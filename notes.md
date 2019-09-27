@@ -16,7 +16,8 @@ Use just QEMU for CPU. or alternative QEMU based CPU emulation lib https://githu
 - Disadvantages  
 	Need to familiarise with QEMU (possibly more complicated than just implementing own interpreter). Unicorn engine has better documentation and is more focused on this task, however also has higher potential to be buggy.  
 	The above disadvantage but again because QEMU looks disgusting to work with  
-	Complexity of syncing dynamic recompilation whilst maintaining the performance benefits of it is extremely high  
+	Complexity of syncing dynamic recompilation whilst maintaining the performance benefits of it is extremely high
+	There does not seem to be any concept of keeping track of cycles within unicorn, accurate cycle info is required for syncing with other components.
 
 
 Potential to narrow targeted platforms initially to early RaspPis that run using armel images (https://wiki.debian.org/RaspberryPi) would allow for development of an OS for RPi that emulates GBA.
