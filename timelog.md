@@ -27,3 +27,7 @@
 ### 26 Sep 2019
 
 * *2 hours* Further investigation of emulation options as above
+
+### 27 Sep 2019
+
+* *3.5 hours* Investigating use of unicorn
