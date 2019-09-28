@@ -31,3 +31,9 @@
 ### 27 Sep 2019
 
 * *3.5 hours* Investigating use of unicorn
+
+### 28 Sep 2019
+
+* *1 hours* Investigating use of unicorn
+* *3 hours* Researching cycle accurate emulation 
+* *1 hours* Looking into cycle calculations for arm IS
