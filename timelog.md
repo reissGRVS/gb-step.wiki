@@ -41,3 +41,4 @@
 ### 29 Sep 2019
 
 * *0.5 hours* Summer status report
+* *2 hours* Sketch rough system diagram
