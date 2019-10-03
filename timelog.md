@@ -42,3 +42,13 @@
 
 * *0.5 hours* Summer status report
 * *2 hours* Sketch rough system diagram
+
+## Week 2
+
+### 01 Oct 2019
+
+* *1 hours* W2 Meeting and Minutes
+
+### 03 Oct 2019
+
+* *2 hours* Define initial finer level tasks for meeting CPU emulation
