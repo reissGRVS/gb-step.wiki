@@ -53,6 +53,6 @@
 
 * *2 hours* Define initial finer level tasks for meeting CPU emulation
 
-### 03 Oct 2019
+### 04 Oct 2019
 
 * *3 hours* Setting up gba skeleton and beginning memory struct, allowing loading of bios and rom image. Also picked logging solution
