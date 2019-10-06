@@ -65,3 +65,4 @@
 
 * *0.5 hours* Condition checking implemented\
 * *1.5 hours* Planning tasks for CPU implementation and continued reading of the ARM instruction set docs in preparation
+* *3 hours* Deciding on how to handle memory writing and reading, first implementation written
