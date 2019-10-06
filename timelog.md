@@ -56,3 +56,11 @@
 ### 04 Oct 2019
 
 * *3 hours* Setting up gba skeleton and beginning memory struct, allowing loading of bios and rom image. Also picked logging solution
+
+### 05 Oct 2019
+
+* *3 hours* Created full model of registers, with banking and status register utilities
+
+### 06 Oct 2019
+
+* *0.5 hours* Condition checking implemented
