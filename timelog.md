@@ -66,3 +66,10 @@
 * *0.5 hours* Condition checking implemented\
 * *1.5 hours* Planning tasks for CPU implementation and continued reading of the ARM instruction set docs in preparation
 * *3 hours* Deciding on how to handle memory writing and reading, first implementation written
+
+## Week 2
+
+### 08 Oct 2019
+
+* *3 hours* Implementation of mode switching and pipeline
+* *2 hours* Planning approach towards implementing instruction sets
