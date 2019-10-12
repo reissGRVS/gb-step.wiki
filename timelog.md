@@ -69,7 +69,12 @@
 
 ## Week 2
 
-### 08 Oct 2019
+### 09 Oct 2019
 
 * *3 hours* Implementation of mode switching and pipeline
 * *2 hours* Planning approach towards implementing instruction sets
+
+### 10 Oct 2019
+
+* *3 hours* Experiment with static initialisation of function array for instruction sets, and benchmarking
+* *1.5 hours* Further planning of approach towards implementing instruction sets
