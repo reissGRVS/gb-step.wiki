@@ -78,3 +78,7 @@
 
 * *3 hours* Experiment with static initialisation of function array for instruction sets, and benchmarking
 * *1.5 hours* Further planning of approach towards implementing instruction sets
+
+## 12 Oct 2019
+
+* *1 hours* Investigate suitability of bit fields for helping decode opcodes
