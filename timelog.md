@@ -82,3 +82,4 @@
 ## 12 Oct 2019
 
 * *1 hours* Investigate suitability of bit fields for helping decode opcodes
+* *5 hours* Write initial instruction decoding solution
