@@ -67,7 +67,7 @@
 * *1.5 hours* Planning tasks for CPU implementation and continued reading of the ARM instruction set docs in preparation
 * *3 hours* Deciding on how to handle memory writing and reading, first implementation written
 
-## Week 2
+## Week 3
 
 ### 09 Oct 2019
 
@@ -79,7 +79,17 @@
 * *3 hours* Experiment with static initialisation of function array for instruction sets, and benchmarking
 * *1.5 hours* Further planning of approach towards implementing instruction sets
 
-## 12 Oct 2019
+### 12 Oct 2019
 
 * *1 hours* Investigate suitability of bit fields for helping decode opcodes
 * *5 hours* Write initial instruction decoding solution
+
+### 13 Oct 2019
+
+* *3 hours* Data Processing Opcodes implementation
+
+## Week 4
+
+### 15 Oct 2019
+
+* *4 hours* Further Data Processing Opcodes implementation - including flag setting
