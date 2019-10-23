@@ -93,3 +93,14 @@
 ### 15 Oct 2019
 
 * *4 hours* Further Data Processing Opcodes implementation - including flag setting
+
+## Week 5
+
+### 22 Oct 2019
+
+* *1 hours* Adding Multiply Ops
+* *3 hours* Adding Single Data Transfer Ops
+
+### 23 Oct 2019
+
+* *2 hours* Adding Single Data Swap and Branches
