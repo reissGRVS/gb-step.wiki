@@ -104,3 +104,4 @@
 ### 23 Oct 2019
 
 * *2 hours* Adding Single Data Swap and Branches
+* *5 hours* Adding Halfword and Blocks Data Transfers
