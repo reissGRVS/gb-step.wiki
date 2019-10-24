@@ -105,3 +105,11 @@
 
 * *2 hours* Adding Single Data Swap and Branches
 * *5 hours* Adding Halfword and Blocks Data Transfers
+* *0.5 hours* Adding SWI and Undefined
+
+### 24 Oct 2019
+
+* *1 hours* Adding clang format and simple PC advancement/calling instructions
+* *0.5 hours* Logging error locations 
+* *0.5 hours* Modify existing open source emulator for comparison of instructions executed in BIOS
+* *4 hours* Fixing bugs when attempting to run BIOS
