@@ -118,3 +118,4 @@
 
 * *1.5 hours* Find appropriate disassembly tool - Chose ghidra
 * *0.5 hours* Identify issues with BIOS running - no PSR Transfers, Thumb Mode or Condition Checking
+* *3.5 hours* Finding and fixing BIOS running bugs, getting to point where it tries to switch to Thumb Mode
