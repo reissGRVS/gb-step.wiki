@@ -113,3 +113,8 @@
 * *0.5 hours* Logging error locations 
 * *0.5 hours* Modify existing open source emulator for comparison of instructions executed in BIOS
 * *4 hours* Fixing bugs when attempting to run BIOS
+
+### 27 Oct 2019
+
+* *1.5 hours* Find appropriate disassembly tool - Chose ghidra
+* *0.5 hours* Identify issues with BIOS running - no PSR Transfers, Thumb Mode or Condition Checking
