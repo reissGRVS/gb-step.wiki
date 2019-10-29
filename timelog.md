@@ -120,3 +120,10 @@
 * *0.5 hours* Identify issues with BIOS running - no PSR Transfers, Thumb Mode or Condition Checking
 * *3.5 hours* Finding and fixing BIOS running bugs, getting to point where it tries to switch to Thumb Mode
 * *1 hour* Planning approach for mapping ARM -> Thumb mode
+
+## Week 6
+
+### 29 Oct 2019
+
+* *1.5 hours* Deciding on best approach for implementing Thumb and updating CMake to allow C++17. Experiment with templating.
+* *2 hours* Implement Thumb Decoder. Seperate ARM instructions into versions that accept a vector of args and normal args.
