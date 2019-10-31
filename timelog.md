@@ -132,3 +132,4 @@
 ### 31 Oct 2019
 
 * *4 hours* Implement all thumb opcodes/mappings
+* *2.5 hours* Fixing bugs
