@@ -127,3 +127,8 @@
 
 * *1.5 hours* Deciding on best approach for implementing Thumb and updating CMake to allow C++17. Experiment with templating.
 * *2 hours* Implement Thumb Decoder. Seperate ARM instructions into versions that accept a vector of args and normal args.
+* *2 hours* Set up fetching and binding of Thumb instructions
+
+### 31 Oct 2019
+
+* *4 hours* Implement all thumb opcodes/mappings
