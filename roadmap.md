@@ -16,6 +16,8 @@ Implement basics of CPU
 ### Completion criteria
 Passing significant portion of [ArmWrestler](https://github.com/reissGRVS/Emu-Docs/blob/master/Game%20Boy%20Advance/test_roms/arm_wrestler/armwrestler.gba) test ROM image
 
+[Note that this will require GPU output]
+
 ## Component 2 - PPU and Display
 ### Tasks
 Each subsection of GBATEK [LCD Video Controller](https://problemkaputt.de/gbatek.htm#gbalcdvideocontroller) specs
