@@ -133,3 +133,10 @@
 
 * *4 hours* Implement all thumb opcodes/mappings
 * *2.5 hours* Fixing bugs
+
+## Week 6
+
+### 5 Nov 2019
+
+* *3 hours* Added SFML Window Creation and Screen interface
+* *1 hour* Consolidate understanding of memory access cycles and requirements to run ARMWrestler
