@@ -140,3 +140,5 @@
 
 * *3 hours* Added SFML Window Creation and Screen interface
 * *1 hour* Consolidate understanding of memory access cycles and requirements to run ARMWrestler
+* *2 hours* Implementing IRQs
+* *3 hours* Hunting bugs to get ArmWrestler to run
