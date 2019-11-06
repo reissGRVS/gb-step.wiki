@@ -142,3 +142,8 @@
 * *1 hour* Consolidate understanding of memory access cycles and requirements to run ARMWrestler
 * *2 hours* Implementing IRQs
 * *3 hours* Hunting bugs to get ArmWrestler to run
+
+### 5 Nov 2019
+
+* *4 hours* More bug hunting, squashed enough to get ArmWrestler to display! Hooray
+* *0.5 hours* Added joypad input
