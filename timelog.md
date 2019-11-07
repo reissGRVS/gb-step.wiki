@@ -134,7 +134,7 @@
 * *4 hours* Implement all thumb opcodes/mappings
 * *2.5 hours* Fixing bugs
 
-## Week 6
+## Week 7
 
 ### 5 Nov 2019
 
@@ -147,3 +147,7 @@
 
 * *4 hours* More bug hunting, squashed enough to get ArmWrestler to display! Hooray
 * *0.5 hours* Added joypad input
+
+### 6 Nov 2019
+
+* *4 hours* More bug hunting, now using ArmWrestler to identify fault ALU ops
