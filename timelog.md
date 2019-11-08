@@ -151,3 +151,4 @@
 ### 6 Nov 2019
 
 * *4 hours* More bug hunting, now using ArmWrestler to identify fault ALU ops
+* *1 hour* Fixed all ALU ops https://github.com/reissGRVS/gb-step/commit/6fd007a841df1cc36cf433c3825298e78ca481d5
