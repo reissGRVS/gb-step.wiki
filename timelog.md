@@ -143,12 +143,16 @@
 * *2 hours* Implementing IRQs
 * *3 hours* Hunting bugs to get ArmWrestler to run
 
-### 5 Nov 2019
+### 6 Nov 2019
 
 * *4 hours* More bug hunting, squashed enough to get ArmWrestler to display! Hooray
 * *0.5 hours* Added joypad input
 
-### 6 Nov 2019
+### 7 Nov 2019
 
 * *4 hours* More bug hunting, now using ArmWrestler to identify fault ALU ops
 * *1 hour* Fixed all ALU ops https://github.com/reissGRVS/gb-step/commit/6fd007a841df1cc36cf433c3825298e78ca481d5
+
+### 8 Nov 2019
+
+* *2 hours* Fixed LDs in Armwrestler, all appropriate arm tests now pass. Thumbwrestler is currently broken. 
