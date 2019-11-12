@@ -155,4 +155,11 @@
 
 ### 8 Nov 2019
 
-* *2 hours* Fixed LDs in Armwrestler, all appropriate arm tests now pass. Thumbwrestler is currently broken. 
+* *2 hours* Fixed LDs in Armwrestler, all appropriate arm tests now pass. Thumbwrestler is currently broken.
+
+## Week 8
+
+### 12 Nov 2019
+
+* *2 hours* Adding BGMode 4 to PPU
+* *2 hours* Researching gdb stubs and planning debugger
