@@ -167,3 +167,7 @@
 ### 13 Nov 2019
 
 * *6 hours* Debugger implementation
+
+### 14 Nov 2019
+
+* *5 hours* Further Debugger implementation and refactoring to allow for this
