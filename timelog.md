@@ -163,3 +163,7 @@
 
 * *2 hours* Adding BGMode 4 to PPU
 * *2 hours* Researching gdb stubs and planning debugger
+
+### 13 Nov 2019
+
+* *6 hours* Debugger implementation
