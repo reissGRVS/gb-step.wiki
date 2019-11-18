@@ -171,3 +171,9 @@
 ### 14 Nov 2019
 
 * *5 hours* Further Debugger implementation and refactoring to allow for this
+
+## Week 8
+
+### 18 Nov 2019
+
+* *5 hours* Fixed Thumb ALU mapping and no pipeline flush after pop. Thumbwrestler is now no longer blocked from booting
