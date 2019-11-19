@@ -183,3 +183,4 @@
 * *1 hour* Fixed Thumb ADD and NEG instructions
 * *1 hour* Fixed ROR and RRX
 * *2 hours* Fixed Thumb Loads and reduced duplication of code. Thumbwrestler now fully passing.
+* *2.5 hours* Rough implementation of BG Mode 0
