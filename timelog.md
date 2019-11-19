@@ -177,3 +177,9 @@
 ### 18 Nov 2019
 
 * *5 hours* Fixed Thumb ALU mapping and no pipeline flush after pop. Thumbwrestler is now no longer blocked from booting
+
+### 19 Nov 2019
+
+* *1 hour* Fixed Thumb ADD and NEG instructions
+* *1 hour* Fixed ROR and RRX
+* *2 hours* Fixed Thumb Loads and reduced duplication of code. Thumbwrestler now fully passing.
