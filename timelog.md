@@ -184,3 +184,7 @@
 * *1 hour* Fixed ROR and RRX
 * *2 hours* Fixed Thumb Loads and reduced duplication of code. Thumbwrestler now fully passing.
 * *2.5 hours* Rough implementation of BG Mode 0
+
+### 20 Nov 2019
+
+* *5 hours* Design and first implementation of DMA controller and channels
