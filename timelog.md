@@ -172,7 +172,7 @@
 
 * *5 hours* Further Debugger implementation and refactoring to allow for this
 
-## Week 8
+## Week 9
 
 ### 18 Nov 2019
 
@@ -188,3 +188,17 @@
 ### 20 Nov 2019
 
 * *5 hours* Design and first implementation of DMA controller and channels
+
+## Week 11
+
+### 2 Dec 2019
+
+* *10 hours* Timer implementation and bug investigation
+
+### 3 Dec 2019
+
+* *3 hours* Further bug investigation and fixing CMP op
+
+### 4 Dec 2019
+
+* *6 hours* Fixed Mode changes, interrupt LR set, LS comparison, Thumb Byte load and store with immediate offset
