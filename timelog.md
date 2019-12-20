@@ -214,6 +214,8 @@
 ### 15 Dec 2019
 * *6 hours* Find and fix Thumb SWI bug
 
+## Week 13
+
 ### 17 Dec 2019
 * *7 hours* Add Text Mode support to PPU, including screens, scrolling, tile flipping and palette resolution.
 
