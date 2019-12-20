@@ -221,3 +221,7 @@
 
 ### 18 Dec 2019
 * *6 hours* Added simple OBJ drawing implementation
+
+### 20 Dec 2019
+* *1 hour* Status report
+* *2 hours* PPU background ordering implementation and horizontal flip bug fix
