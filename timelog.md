@@ -202,3 +202,20 @@
 ### 4 Dec 2019
 
 * *6 hours* Fixed Mode changes, interrupt LR set, LS comparison, Thumb Byte load and store with immediate offset
+
+## Week 12
+
+### 12 Dec 2019
+* *6 hours* Researching and implementing proper instruction timing
+
+### 14 Dec 2019
+* *8 hours* Fix Thumb LS Sign Ext,  Fixed Thumb IRQs, made BGLine drawing more generic, Fixed IRQ acknowledgments, Fixed DMA increments
+
+### 15 Dec 2019
+* *6 hours* Find and fix Thumb SWI bug
+
+### 17 Dec 2019
+* *7 hours* Add Text Mode support to PPU, including screens, scrolling, tile flipping and palette resolution.
+
+### 18 Dec 2019
+* *6 hours* Added simple OBJ drawing implementation
