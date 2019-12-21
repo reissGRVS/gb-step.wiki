@@ -225,3 +225,11 @@
 ### 20 Dec 2019
 * *1 hour* Status report
 * *2 hours* PPU background ordering implementation and horizontal flip bug fix
+* *3 hours* Fixing and tidying up timer implementation
+* *1 hour* Adding Waitstate timings
+* *6 hours* Bug investigation for running Pokemon Emerald
+
+### 21 Dec 2019
+* *1 hour* Research Cart Backup types and behaviour
+* *1.5 hours* Fix DMA details per channel. Add detection of cart backup types.
+* *1.5 hours* Implement Flash Backup Type. Pokemon now boots :1st_place_medal: 
