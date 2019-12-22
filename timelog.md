@@ -234,3 +234,6 @@
 * *1.5 hours* Fix DMA details per channel. Add detection of cart backup types.
 * *1.5 hours* Implement Flash Backup Type. Pokemon now boots :1st_place_medal:
 * *3 hours* Set DMA memory access timings. Fix frame selection, sprite palette selection and added correct sprite draw order.
+
+### 22 Dec 2019
+*0.5 hours* Add standard SRAM implementation
