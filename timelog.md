@@ -236,4 +236,23 @@
 * *3 hours* Set DMA memory access timings. Fix frame selection, sprite palette selection and added correct sprite draw order.
 
 ### 22 Dec 2019
-*0.5 hours* Add standard SRAM implementation
+* *0.5 hours* Add standard SRAM implementation
+* *0.5 hours* Add VCounter interrupts
+* *2 hours* Made DMA implementation more complete, allowing proper handling for blank DMAs. Solved inconsistent start up rendering. 
+* *0.5 hours* Set proper background colour. 
+
+## Week 14
+
+### 23 Dec 2019
+* *3 hours* Large refactor and formatting overhaul
+* *8 hours* Redesign of IO registers
+
+### 24 Dec 2019
+* *4 hours* Finish redesign of IO registers
+* *2 hours* Investigating unusual segfault
+
+### 25 Dec 2019
+* *2 hours* Changed ToSize functions to safer implementation with reporting of errors.
+* *0.5 hours* Implement HALT. BIOS now completes! :100: 
+
+
