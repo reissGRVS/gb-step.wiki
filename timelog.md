@@ -256,3 +256,11 @@
 * *0.5 hours* Implement HALT. BIOS now completes! :100: 
 
 
+## Week 14
+
+### 19 Jan 2020
+
+* *1 hour* Fixing build issues for clang
+* *2 hours* Bug hunting. Fixed issue with interrupt handling skipping an instruction. Pokemon Emerald now runs.
+* *0.5 hours* Stripped out most logging to improve performance.
+* *0.5 hours* Research profiling tools
