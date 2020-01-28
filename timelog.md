@@ -264,3 +264,53 @@
 * *2 hours* Bug hunting. Fixed issue with interrupt handling skipping an instruction. Pokemon Emerald now runs.
 * *0.5 hours* Stripped out most logging to improve performance.
 * *0.5 hours* Research profiling tools
+
+## Week 15
+
+### 22 Jan 2020
+
+* *1 hour* Added exit using ESC and save functionality for Flash
+* *1 hour* Redesigned parameter parsing to minimise memory allocs
+* *2 hours* Improved RegisterSet efficiency e.g. by reducing shifts
+* *4 hours* Made CPU fully compliant with eggvance gba-suite arm tests
+
+### 23 Jan 2020
+
+* *2 hours* Made CPU fully compliant with eggvance gba-suite arm tests
+* *0.5 hours* Add SRAM save files
+
+### 24 Jan 2020
+
+* *0.5 hours* Further performance improvements, reducing copies, cutting logging
+* *2.5 hours* Redesign PPU Text Mode to increase performance
+* *0.5 hours* Made compatible with AppleClang
+
+### 25 Jan 2020
+
+* *1 hour* Fixed sprite bug at edge of display
+
+### 26 Jan 2020
+
+* *5 hours* Implement blending effects
+* *5 hours* Implement RotScale backgrounds
+
+## Week 16
+
+### 27 Jan 2020
+
+* *1 hour* Fixes for RotScale backgrounds
+* *0.5 hour* Fixed obj transparency to only apply on correct layers
+* *2 hours* PPU object and affine refactoring. Initial attempt at affine objects.
+* *4 hours* Add affine sprite support
+* *0.5 hours* Fix HFlip bug
+* *0.5 hours* Improve Timers performance. Reducing unnecessary calls to each Timer.
+* *0.5 hours* Minor PPU speedups.
+* *2 hours* Added Operation caching.
+
+### 28 Jan 2020
+* *0.5 hours* Improve OBJ rendering efficiency
+
+
+
+
+
