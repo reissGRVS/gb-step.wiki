@@ -309,6 +309,10 @@
 
 ### 28 Jan 2020
 * *0.5 hours* Improve OBJ rendering efficiency
+* *1 hour* Meeting with Jeremy to discuss plan for dissertation
+
+### 29 Jan 2020
+* *1 hour* Developing Evaluation plan, including emulators to compare against and ROMs to compare with
 
 
 
