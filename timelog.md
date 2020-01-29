@@ -313,6 +313,7 @@
 
 ### 29 Jan 2020
 * *1 hour* Developing Evaluation plan, including emulators to compare against and ROMs to compare with
+* *1 hour* Read hall of fame dissertation evaluations
 
 
 
