@@ -315,7 +315,13 @@
 * *1 hour* Developing Evaluation plan, including emulators to compare against and ROMs to compare with
 * *1 hour* Read hall of fame dissertation evaluations
 
+### 30 Jan 2020
+* *4 hours* Selecting and modifying emulators to allow for benchmarking.
 
+### 31 Jan 2020
+* *7 hours* Modifying emulators to allow for benchmarking, writing scripts to evaluate and extract data, running evaluations
 
+### 2 Feb 2020
+* *4 hours* Developing outline of evaluation and benchmarking pokemon on laptop
 
 
