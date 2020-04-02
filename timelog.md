@@ -324,4 +324,42 @@
 ### 2 Feb 2020
 * *4 hours* Developing outline of evaluation and benchmarking pokemon on laptop
 
+## Week 18
 
+### 12 Feb 2020
+* *3 hours* Pregenerate DataProc Shift details. Minimise DMA controller checking.
+
+### 15 Feb 2020
+* *4 hours* Reintroduce memory interface and extract IRQ to own interface
+
+## Week 18
+
+### 21 Feb 2020
+* *3 hours* PPU Refactoring, including object drawing and SFX
+* *1 hour* Added Controller support
+
+## Week 21
+
+### 15 Mar 2020
+* *3 hours* Laid out base for APU IO, APU, and DMA APU Requests
+
+## Week 22
+
+### 16 Mar 2020
+* *5 hours* Implement Audio Digital Channels
+
+### 17 Mar 2020
+* *3 hours* Find and fix Timer overflow
+
+## Week 23
+
+### 23 Mar 2020
+* *8 hours* Window effect implemented and fixing OBJ effects
+
+### 24 Mar 2020
+* *3 hours* Mosaic effect implemented
+
+## Week 24
+
+### 1 Apr 2020
+* *3 hours* Reintroduce logging and properly encapsulate logging and joypad
