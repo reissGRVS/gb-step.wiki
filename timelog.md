@@ -324,6 +324,9 @@
 ### 2 Feb 2020
 * *4 hours* Developing outline of evaluation and benchmarking pokemon on laptop
 
+### 3 Feb 2020
+* *120 hours* Throughout February/May working on dissertation. Not listed individually
+
 ## Week 18
 
 ### 12 Feb 2020
